@@ -56,7 +56,10 @@ I’m especially interested in:
 ---
 
 ## ⚡ Fun Fact
-I enjoy solving complex data problems and turning messy datasets into structured, meaningful insights.
+I enjoy solving complex data problems and turning messy datasets into structured, meaningful insights. I always lose track of time at the gym; it’s basically my second home.
+Arsenal FC has my heart and occasionally, my blood pressure; no regrets (mostly).
+Coffee + good music = my perfect productivity combo.
+I believe growth looks good on everyone, whether it’s physical, mental, or academic.
 
 ---
 

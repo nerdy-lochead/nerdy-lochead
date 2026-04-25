@@ -39,7 +39,8 @@ I’m especially interested in:
 ---
 
 ## 📌 Featured Projects
-🔹 *Coming soon*   
+
+* Sales Pipeline Project (ETL with Python & SQL)
 
 ---
 
